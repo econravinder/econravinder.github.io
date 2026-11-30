@@ -582,7 +582,8 @@ body.po-open {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 10px;
+  column-gap: 10px;
+  row-gap: 0;
   margin: 0 0 2.2vh;
 }
 
@@ -594,6 +595,7 @@ body.po-open {
   padding: clamp(5px, 1.1vh, 10px) 22px;
   border: 1.5px solid rgba(255, 255, 255, 0.7);
   border-radius: 9999px;
+  margin: 5px 0;
   transition: background-color 0.15s ease;
 }
 
@@ -602,6 +604,11 @@ body.po-open {
   background-color: rgba(255, 255, 255, 0.14);
   color: #ffffff;
   outline: none;
+}
+
+.po-break {
+  flex-basis: 100%;
+  height: 0;
 }
 
 .po-icons {
@@ -643,8 +650,8 @@ body.po-open {
 }
 
 @media (max-width: 560px) {
-  .po-nav { gap: 6px; }
-  .po-nav a { padding: 5px 14px; font-size: 13.5px; }
+  .po-nav { column-gap: 6px; }
+  .po-nav a { padding: 5px 14px; font-size: 13.5px; margin: 3px 0; }
 }
 
 /* Horizontal Rule & Footer */

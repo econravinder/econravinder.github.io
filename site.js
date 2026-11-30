@@ -28,6 +28,7 @@
         '<a href="index.html">About</a>' +
         '<a href="research.html">Research</a>' +
         '<a href="jmp.html">Job Market Paper</a>' +
+        '<span class="po-break" aria-hidden="true"></span>' +
         '<a href="teaching.html">Teaching</a>' +
         '<a href="cv.html">CV</a>' +
       '</nav>' +
